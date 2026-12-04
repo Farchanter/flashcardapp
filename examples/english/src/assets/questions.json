@@ -2526,12 +2526,12 @@
       "answer": "Mien"
     },
     {
-      "category: "Noun",
+      "category": "Noun",
       "question": "A quantity of thread, yarn, etc., wound on a reel then removed and loosely knotted into an oblong shape",
       "answer": "Skein"
     },
     {
-"category": "Noun",
+		"category": "Noun",
       "question":"A political system that combines elements of theocracy and Republican democracy, proposed by Joseph Smith",
       "answer":"Theodemocracy"
     }

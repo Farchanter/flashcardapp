@@ -300,7 +300,12 @@
 		"category": "Vocabulary",
 		"question": "The Hotels",
 		"answer": "Nel Mehemaikenkwe"
-	  }
+	  },
+    {
+"category": "Vocabulary",
+      "question": "The Restaurant",
+      "answer": "Ne Ehenta Mitsink"
+    }
 	]
   }
   

@@ -435,7 +435,17 @@
 		"category": "Vocabulary",
 		"question": "The Offices",
 		"answer": "Die Affisse"
-	  }
+	  },
+    {
+    "category": "Vocabulary",
+      "question": "The Room",
+      "answer": "Die Schtubb"
+    },
+    {
+    "category": "Vocabulary",
+      "question": "The Rooms",
+      "answer": "Die Schtuwwe"
+    }
 	]
   }
   

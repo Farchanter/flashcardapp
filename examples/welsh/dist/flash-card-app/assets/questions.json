@@ -180,7 +180,27 @@
 			"category": "Vocabulary",
 			"question": "The Cats",
 			"answer": "Y Cathod"
-		}
+		},
+    {
+      "category": "Vocabulary",
+      "question": "Please (formal)",
+      "answer": "Os gwelwch yn dda"
+    },
+    {
+      "category": "Vocabulary",
+      "question": "Please (informal)",
+      "answer": "Os gweli di’n dda"
+    },
+    {
+      "category": "Vocabulary",
+      "question": "Please (anglicized)",
+      "answer": "Plîs"
+    },
+    {
+      "category": "Vocabulary",
+      "question": "Thank you",
+      "answer": "Diolch"
+    }
 	]
   }
   
